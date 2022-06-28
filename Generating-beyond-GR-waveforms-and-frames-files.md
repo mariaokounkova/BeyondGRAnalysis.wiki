@@ -32,7 +32,7 @@ where `ELL` is the value of the coupling constant, and `SNR` is the signal-to-no
 
 Given your beyond-GR waveforms and injections, you can now plot them using `PlotWaveforms.ipynb` to generate figures like:
 
-[[/Graphics/WikiGraphics/InjectedWaveformsSameDist.pdf|ALT TEXT]]
+[[https://github.com/mariaokounkova/BeyondGRAnalysis/blob/master/Graphics/Wiki/InjectedWaveforms.png|]]
 
 ### Additional information
 
