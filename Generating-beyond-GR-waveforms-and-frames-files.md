@@ -28,6 +28,12 @@ BilbyPE/PHENOM_dCS_ELL_SNR
 ```
 where `ELL` is the value of the coupling constant, and `SNR` is the signal-to-noise ratio. Inside will be the frames files in `Frames`, files to run an analysis with `Bilby`, and files to run an analysis with `BayesWave`. 
 
+### Plotting your waveforms
+
+Given your beyond-GR waveforms and injections, you can now plot them using `PlotWaveforms.ipynb` to generate figures like:
+
+[[/Graphics/WikiGraphics/InjectedWaveformsSameDist.pdf|ALT TEXT]]
+
 ### Additional information
 
 For the very first steps in post-processing a SpEC beyond-GR NR simulation, use the script `Process_dCS_Waveforms.py` which post-processes the  `rhOverM_Extrapolated_N*.h5` and `rMDeltaPsi4_Extrapolated_N*.h5` to create `BackgroundStrain.h5` and `DeltaStrain.h5`. Note that you do not need to do this step for this project as the files are already in the repository - this is only if you are performing a new beyond-GR NR simulation with SpEC. 
