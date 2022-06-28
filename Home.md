@@ -7,4 +7,4 @@ Performing a similar analysis takes a number of steps:
 3. Perform a template-based Bilby analysis ([instructions](https://github.com/mariaokounkova/BeyondGRAnalysis/wiki/Running-a-Bilby-template-based-analysis))
 4. Jointly post-process the analysis data ([instructions](https://github.com/mariaokounkova/BeyondGRAnalysis/wiki/Post-processing-the-Bilby-and-Bayeswave-Results))
 
-[[https://github.com/mariaokounkova/BeyondGRAnalysis/blob/master/Graphics/Wiki/InjectedWaveforms.png|d]]
+[[https://github.com/mariaokounkova/BeyondGRAnalysis/blob/master/Graphics/Wiki/InjectedWaveforms.png|]]
