@@ -36,9 +36,11 @@ reclal.py --li-samples-file summary_pages/samples/summary_pages_pesummary.dat --
 
 This will generate a directory `LI_reconstruct` with reconstructed waveforms sampled from the Bilby posterior distributions. In particular, `waveforms_samples.npy` contains waveforms sampled from the posterior, and `*_summary_waveforms_samples.dat` contains maximum likelihood and MAP waveforms and their respective confidence intervals for detector `*`. 
 
-### Generating plots
+### Computing mismatches and generating plots
 
 All of the analysis including computing mismatches between reconstructed Bayeswave and Bilby waveforms can be found in `BilbyBayeswaveAnalysis.ipynb`, letting you produce plots such as 
 
-
+[[https://github.com/mariaokounkova/BeyondGRAnalysis/blob/master/Graphics/Wiki/Reconstructions.png|]]
+[[https://github.com/mariaokounkova/BeyondGRAnalysis/blob/master/Graphics/Wiki/Mismatches.png|]]
+[[https://github.com/mariaokounkova/BeyondGRAnalysis/blob/master/Graphics/Wiki/BWLIMismatch.png|]]
 
