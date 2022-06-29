@@ -2,10 +2,10 @@ Once we have performed a Bilby and Bayeswave analysis, we can now post-process t
 
 ### Generating summary pages
 
-The first step is to create [summarypages](https://lscsoft.docs.ligo.org/pesummary/stable_docs/core/cli/summarypages.html) of the Bilby run. Inside of the `PHENOM_dCS_ELL_SNR` directory, do
+The first step is to create [summarypages](https://lscsoft.docs.ligo.org/pesummary/stable_docs/core/cli/summarypages.html) of the Bilby run. Inside of the `dCS_ELL_SNR` directory, do
 
 ```
-summarypages --webdir summary_pages --samples outdir_fref/fast_tutorial_result.json --labels summary_pages -c ../Files/fake_config.ini --disable_interactive --disable_corner --disable_expert -multi_process 1 --no_ligo_skymap --disable_remnant --delta_f 0.00048828125 --f_final 2048 --f_low 25 --f_ref 30 --disable_prior_sampling
+summarypages --webdir summary_pages --samples outdir/beyondgr_result.json --labels summary_pages -c ../Files/fake_config.ini --disable_interactive --disable_corner --disable_expert -multi_process 1 --no_ligo_skymap --disable_remnant --delta_f 0.00048828125 --f_final 2048 --f_low 25 --f_ref 30 --disable_prior_sampling
 ```
 
 For a summarypages executable on CIT, you can activate
@@ -28,10 +28,10 @@ In order to generate whitened Bilby and Bayeswave waveform reconstructions, we u
 source /home/sudarshan.ghonge/source_iwc.sh
 ```
 
-First, run the `reclal.py` script to produce waveform reconstructions in the `PHENOM_dCS_*` directory of your choice:
+First, run the `reclal.py` script to produce waveform reconstructions in the `dCS_ELL_SNR` directory of your choice:
 
 ```
-reclal.py --li-samples-file summary_pages/samples/summary_pages_pesummary.dat --psd /path/to/BeyondGRAnalysis/BilbyPE/PHENOM_dCS_0p0_125/BayesWave/Run/1126259462.000_H1-PSD.dat /path/to/BeyondGRAnalysis/BilbyPE/PHENOM_dCS_0p0_125/BayesWave/Run/1126259462.000_L1-PSD.dat /path/toBeyondGRAnalysis/BilbyPE/PHENOM_dCS_0p0_125/BayesWave/Run/1126259462.000_V1-PSD.dat --srate 2048.0 --li-epoch 1126259460.0 --trigtime 1126259462.0 --nwaves 200 --approx IMRPhenomXPHMpseudoFourPN --duration 4.0 --output-dir . --make-plots  --flow 25.0 --ifos H1 L1 V1  --fref 30.0 --amp-order 0
+reclal.py --li-samples-file summary_pages/samples/summary_pages_pesummary.dat --psd /path/to/BeyondGRAnalysis/BilbyBayeswaveAnalysis/dCS_ELL_SNR/BayesWave/Run/1126259462.000_H1-PSD.dat /path/to/BeyondGRAnalysis/BilbyBayeswaveAnalysis/dCS_ELL_SNR/BayesWave/Run/1126259462.000_L1-PSD.dat /path/toBeyondGRAnalysis/BilbyBayeswaveAnalysis/dCS_ELL_SNR/BayesWave/Run/1126259462.000_V1-PSD.dat --srate 2048.0 --li-epoch 1126259460.0 --trigtime 1126259462.0 --nwaves 200 --approx IMRPhenomXPHMpseudoFourPN --duration 4.0 --output-dir . --make-plots  --flow 25.0 --ifos H1 L1 V1  --fref 30.0 --amp-order 0
 ```
 
 This will generate a directory `LI_reconstruct` with reconstructed waveforms sampled from the Bilby posterior distributions. In particular, `waveforms_samples.npy` contains waveforms sampled from the posterior, and `*_summary_waveforms_samples.dat` contains maximum likelihood and MAP waveforms and their respective confidence intervals for detector `*`. 
