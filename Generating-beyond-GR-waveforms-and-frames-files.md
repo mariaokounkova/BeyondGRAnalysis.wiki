@@ -20,7 +20,7 @@ This will generate files in `Waveforms/Lev*` of the form `dCS_Strain_**.h5` wher
 
 ### Generating Frames Files
 
-Now that we have the waveforms, let's generate frames files for our injected data. This happens in the notebook `GenerateFramesFiles.ipynb` using the method `CreateFramesFiles` (there is an example in the notebook), where you specify injection parameters and an SNR. 
+Now that we have the waveforms, let's generate frames files for our injected data. This happens in the notebook `GenerateFramesFiles.ipynb` using the method `CreateFramesFiles` (there is an example in the notebook), where you specify injection parameters and an SNR. Before you do this, modify the file `BilbyBayeswaveAnalysis/Files/Frames.py` to point to your `BeyondGRAnalysis` path for the `root_dir` variable. 
 
 This will create a directory of the form
 ```
