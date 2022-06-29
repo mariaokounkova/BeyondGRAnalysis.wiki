@@ -47,10 +47,10 @@ source /home/albert.einstein/opt/lscsoft/bayeswave/etc/bayeswave-user-env.sh
 Now that we have generated the frames files for a given ell and snr in 
 
 ```
-BilbyPE/PHENOM_dCS_ELL_SNR
+BilbyBayeswaveAnalysis/dCS_ELL_SNR
 ```
 
-we can run a Bayeswave morphology-independent analysis. First, go to the directory `BilbyPE/PHENOM_dCS_ELL_SNR/Bayeswave`. Here, you will see files
+we can run a Bayeswave morphology-independent analysis. First, go to the directory `BilbyBayeswaveAnalysis/dCS_ELL_SNR/Bayeswave`. Here, you will see files
 
 ```
 dCS.ini # the configuration file for the analysis
