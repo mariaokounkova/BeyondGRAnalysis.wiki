@@ -44,3 +44,8 @@ All of the analysis including computing mismatches between reconstructed Bayeswa
 [[https://github.com/mariaokounkova/BeyondGRAnalysis/blob/master/Graphics/Wiki/Mismatches.png|]]
 [[https://github.com/mariaokounkova/BeyondGRAnalysis/blob/master/Graphics/Wiki/BWLIMismatch.png|]]
 
+If you would like, the `igwn-wave-compare` code from Sudarshan Ghonge, available [here](https://git.ligo.org/sudarshan-ghonge/igwn-wave-compare) also generates Bilby - Bayeswave comparison plots, which can be called with
+
+```
+bw_li_inj.py --bw-dir BayesWave/Run/trigtime_1126259462.000000000_0.0_0.0_0 --li-dir LI_reconstruct --flow 30.0 --fhigh 1024.0 --srate 2048.0 --ifos H1 L1 V1 --trigtime 1126259462.0 --epoch 1126259460.0 --duration 4.0 --output-dir bw_li_output --make-plots --whitened-data
+```
