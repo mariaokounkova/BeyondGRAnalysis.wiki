@@ -22,11 +22,23 @@ This will then create a directory `summary_pages` which will contain parameter p
 
 ### Generating waveform reconstructions
 
-In order to generate whitened Bilby and Bayeswave waveform reconstructions on CIT, do
+In order to generate whitened Bilby and Bayeswave waveform reconstructions, we use the `igwn-wave-compare` code from Sudarshan Ghonge, available [here](https://git.ligo.org/sudarshan-ghonge/igwn-wave-compare). On CIT, this can be accessed using
 
+```
+source /home/sudarshan.ghonge/source_iwc.sh
+```
 
+First, run the `reclal.py` script to produce waveform reconstructions in the `PHENOM_dCS_*` directory of your choice:
+
+```
+reclal.py --li-samples-file summary_pages/samples/summary_pages_pesummary.dat --psd /path/to/BeyondGRAnalysis/BilbyPE/PHENOM_dCS_0p0_125/BayesWave/Run/1126259462.000_H1-PSD.dat /path/to/BeyondGRAnalysis/BilbyPE/PHENOM_dCS_0p0_125/BayesWave/Run/1126259462.000_L1-PSD.dat /path/toBeyondGRAnalysis/BilbyPE/PHENOM_dCS_0p0_125/BayesWave/Run/1126259462.000_V1-PSD.dat --srate 2048.0 --li-epoch 1126259460.0 --trigtime 1126259462.0 --nwaves 200 --approx IMRPhenomXPHMpseudoFourPN --duration 4.0 --output-dir . --make-plots  --flow 25.0 --ifos H1 L1 V1  --fref 30.0 --amp-order 0
+```
+
+This will generate a directory `LI_reconstruct` with reconstructed waveforms sampled from the Bilby posterior distributions. In particular, `waveforms_samples.npy` contains waveforms sampled from the posterior, and `*_summary_waveforms_samples.dat` contains maximum likelihood and MAP waveforms and their respective confidence intervals for detector `*`. 
 
 ### Generating plots
+
+All of the analysis including computing mismatches between reconstructed Bayeswave and Bilby waveforms can be found in `BilbyBayeswaveAnalysis.ipynb`, letting you produce plots such as 
 
 
 
