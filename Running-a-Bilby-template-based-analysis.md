@@ -1,3 +1,17 @@
+### Setting up Bilby
+
+Instructions for installing and running Bilby can be found [here](https://lscsoft.docs.ligo.org/bilby/installation.html). 
+
+On CIT, Bilby is already available in the `igwn-py38` conda environment, so you can run
+
+```
+conda deactivate
+source /cvmfs/oasis.opensciencegrid.org/ligo/sw/conda/etc/profile.d/conda.sh
+conda activate igwn-py38
+```
+
+### Running Bilby on beyond-GR injections
+
 Now that we have generated the frames files for a given ell and snr in 
 
 ```
