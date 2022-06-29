@@ -33,7 +33,7 @@ run_bilby.dag # dagman submission script - useful for CIT
 Within `Frames.py`, you can modify which *waveform approximant* you would like to use, as well as the parameters of the Bilby sampler. 
 Within `Frame.prior`, you can modify the priors Bilby will use for various parameters.
 
-To run the actual analysis on CIT, modify `run_bilby.sh` to include the environment you would like, `run_bilby.sub` for your accounting group and memory requirements, change the paths to point to your `BeyondGRAnalysis` repository, and submit with 
+To run the actual analysis on CIT, modify `run_bilby.sh` to include the environment you would like, `run_bilby.sub` for your accounting group and memory requirements, change the paths in `run_bilby.sh`, `run_bilby.sub`, and `run_bilby.dag` to point to your `BeyondGRAnalysis` repository, and submit with 
 
 ```
 condor_submit_dag run_bilby.dag
