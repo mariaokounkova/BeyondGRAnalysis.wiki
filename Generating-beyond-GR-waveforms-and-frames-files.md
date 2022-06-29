@@ -24,7 +24,7 @@ Now that we have the waveforms, let's generate frames files for our injected dat
 
 This will create a directory of the form
 ```
-BilbyPE/PHENOM_dCS_ELL_SNR
+BilbyBayeswaveAnalysis/dCS_ELL_SNR
 ```
 where `ELL` is the value of the coupling constant, and `SNR` is the signal-to-noise ratio. Inside will be the frames files in `Frames`, files to run an analysis with `Bilby`, and files to run an analysis with `BayesWave`. 
 
