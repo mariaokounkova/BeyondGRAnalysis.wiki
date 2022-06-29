@@ -43,6 +43,6 @@ If you are not running on CIT, then use a wrapper file for your job scheduler to
 
 The analysis will produce a directory
 ```
-outdir_fref
+outdir
 ```
 which will include all of the Bilby output. 
